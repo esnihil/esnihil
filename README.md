@@ -8,8 +8,9 @@ esnihil@qloq:~$ whoami --verbose
   ROLE      Learner building open-source tools I actually use
   FOCUS     Native Android (Kotlin) · AI · MCP on mobile
   SHIPPING  Qloq v1.0.0 — minimal AMOLED-black Android AI & MCP client
+  UPSTREAM  Forked from RikkaHub (re-ovo/rikkahub)
   LICENSE   AGPL-3.0 (free, BYOK, zero trackers)
-  X         https://x.com/esnihil
+  X         [https://x.com/esnihil](https://x.com/esnihil)
 ```
 
 [**`$ open qloq`**](https://github.com/esnihil/qloq) &nbsp;·&nbsp; [**`$ download --apk`**](https://github.com/esnihil/qloq/releases) &nbsp;·&nbsp; [**`$ report-bug`**](https://github.com/esnihil/qloq/issues) &nbsp;·&nbsp; [**`$ follow @esnihil`**](https://x.com/esnihil)
@@ -28,7 +29,7 @@ drwxr-xr-x  esnihil  qloq/    v1.0.0 — Native Android AI client with MCP suppo
 - **Pure AMOLED black UI** built natively for Android
 - **BYOK multi-provider** — connect directly with your own API keys, no middleman server
 - **MCP server support + local tools** — clipboard, JS execution, and inline charts inside chat
-- **100% open-source (AGPL-3.0)** — inspect the code or grab the latest APK from [Releases](https://github.com/esnihil/qloq/releases)
+- **100% open-source (AGPL-3.0)** — independently maintained fork of [RikkaHub](https://github.com/re-ovo/rikkahub); inspect the code or grab the latest APK from [Releases](https://github.com/esnihil/qloq/releases)
 
 </details>
 
