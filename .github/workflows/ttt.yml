@@ -1,0 +1,47 @@
+name: Terminal Tic-Tac-Toe
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ttt-game
+  cancel-in-progress: false
+
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'ttt-')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Apply move to board
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          PLAYER: ${{ github.event.issue.user.login }}
+          REPO: ${{ github.repository }}
+        run: node scripts/ttt.mjs apply
+
+      - name: Commit and push board update
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "esnihil-terminal-bot"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add README.md game/state.json
+            git commit -m "chore(ttt): update board [skip ci]"
+            git push
+          fi
+
+      - name: Reply and close issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: node scripts/ttt.mjs finish
