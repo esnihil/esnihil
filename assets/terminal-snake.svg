@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+  <style>
+    .bg { fill: #050505; stroke: #222222; stroke-width: 1.5; }
+    .bar { fill: #0d0d0d; }
+    .divider { stroke: #1f1f1f; stroke-width: 1; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace; }
+    .title { fill: #8b949e; font-size: 12px; }
+    .score-lbl { fill: #6e7681; font-size: 12px; }
+    .score-val { fill: #39d353; font-size: 12px; font-weight: 700; }
+    .food { font-size: 13px; font-weight: 700; letter-spacing: 0.5px; }
+    .cursor { fill: #39d353; animation: blink 1s step-end infinite; }
+
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      50.01%, 100% { opacity: 0; }
+    }
+
+    @keyframes slither {
+        0.00% { transform: translate(60px, 64px); }
+       23.93% { transform: translate(730px, 64px); }
+       25.36% { transform: translate(730px, 104px); }
+       47.14% { transform: translate(120px, 104px); }
+       48.57% { transform: translate(120px, 144px); }
+       70.36% { transform: translate(730px, 144px); }
+       71.79% { transform: translate(730px, 184px); }
+       95.71% { transform: translate(60px, 184px); }
+      100.00% { transform: translate(60px, 64px); }
+    }
+
+    .s0 { transform: translate(60px, 64px); animation: slither 14s linear 0.00s infinite; }
+    .s1 { transform: translate(60px, 76px); animation: slither 14s linear -13.94s infinite; }
+    .s2 { transform: translate(60px, 88px); animation: slither 14s linear -13.88s infinite; }
+    .s3 { transform: translate(60px, 100px); animation: slither 14s linear -13.82s infinite; }
+    .s4 { transform: translate(60px, 112px); animation: slither 14s linear -13.76s infinite; }
+    .s5 { transform: translate(60px, 124px); animation: slither 14s linear -13.70s infinite; }
+    .s6 { transform: translate(60px, 136px); animation: slither 14s linear -13.64s infinite; }
+
+    @keyframes eat1 { 0% { opacity: 1; } 10.00% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes eat2 { 0% { opacity: 1; } 20.00% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes eat3 { 0% { opacity: 1; } 35.36% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes eat4 { 0% { opacity: 1; } 53.57% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes eat5 { 0% { opacity: 1; } 64.29% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes eat6 { 0% { opacity: 1; } 81.07% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes eat7 { 0% { opacity: 1; } 91.43% { opacity: 0; } 100% { opacity: 0; } }
+
+    .w1 { opacity: 1; animation: eat1 14s step-end infinite; fill: #ff7b72; }
+    .w2 { opacity: 1; animation: eat2 14s step-end infinite; fill: #ffa657; }
+    .w3 { opacity: 1; animation: eat3 14s step-end infinite; fill: #79c0ff; }
+    .w4 { opacity: 1; animation: eat4 14s step-end infinite; fill: #d2a8ff; }
+    .w5 { opacity: 1; animation: eat5 14s step-end infinite; fill: #ff7b72; }
+    .w6 { opacity: 1; animation: eat6 14s step-end infinite; fill: #f2cc60; }
+    .w7 { opacity: 1; animation: eat7 14s step-end infinite; fill: #79c0ff; }
+
+    @keyframes c0 { 0% { opacity: 1; } 10.00% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes c1 { 0% { opacity: 0; } 10.00% { opacity: 1; } 20.00% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes c2 { 0% { opacity: 0; } 20.00% { opacity: 1; } 35.36% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes c3 { 0% { opacity: 0; } 35.36% { opacity: 1; } 53.57% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes c4 { 0% { opacity: 0; } 53.57% { opacity: 1; } 64.29% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes c5 { 0% { opacity: 0; } 64.29% { opacity: 1; } 81.07% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes c6 { 0% { opacity: 0; } 81.07% { opacity: 1; } 91.43% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes c7 { 0% { opacity: 0; } 91.43% { opacity: 1; } 100% { opacity: 1; } }
+
+    .sc0 { opacity: 1; animation: c0 14s step-end infinite; }
+    .sc1 { opacity: 0; animation: c1 14s step-end infinite; }
+    .sc2 { opacity: 0; animation: c2 14s step-end infinite; }
+    .sc3 { opacity: 0; animation: c3 14s step-end infinite; }
+    .sc4 { opacity: 0; animation: c4 14s step-end infinite; }
+    .sc5 { opacity: 0; animation: c5 14s step-end infinite; }
+    .sc6 { opacity: 0; animation: c6 14s step-end infinite; }
+    .sc7 { opacity: 0; animation: c7 14s step-end infinite; }
+  </style>
+
+  <!-- Terminal Window Frame -->
+  <rect class="bg" x="1" y="1" width="798" height="218" rx="10" fill="#050505" stroke="#222222" stroke-width="1.5" />
+  <path class="bar" d="M 11 2 H 789 A 9 9 0 0 1 798 11 V 34 H 2 V 11 A 9 9 0 0 1 11 2 Z" fill="#0d0d0d" />
+  <line class="divider" x1="2" y1="34" x2="798" y2="34" stroke="#1f1f1f" stroke-width="1" />
+
+  <!-- Window Controls -->
+  <circle cx="22" cy="18" r="5" fill="#ff5f56" />
+  <circle cx="38" cy="18" r="5" fill="#ffbd2e" />
+  <circle cx="54" cy="18" r="5" fill="#27c93f" />
+
+  <!-- Titlebar Prompt -->
+  <text class="mono title" x="76" y="22" fill="#8b949e" font-size="12" font-family="monospace">esnihil@qloq:~$ ./eat-bugs.sh</text>
+  <rect class="cursor" x="294" y="11" width="7" height="13" fill="#39d353" />
+
+  <!-- Live Scoreboard -->
+  <text class="mono score-lbl" x="724" y="22" text-anchor="end" fill="#6e7681" font-size="12" font-family="monospace">EATEN:</text>
+  <text class="mono score-val sc0" x="732" y="22" text-anchor="start" fill="#39d353" font-size="12" font-weight="700" font-family="monospace" opacity="1">0/7</text>
+  <text class="mono score-val sc1" x="732" y="22" text-anchor="start" fill="#39d353" font-size="12" font-weight="700" font-family="monospace" opacity="0">1/7</text>
+  <text class="mono score-val sc2" x="732" y="22" text-anchor="start" fill="#39d353" font-size="12" font-weight="700" font-family="monospace" opacity="0">2/7</text>
+  <text class="mono score-val sc3" x="732" y="22" text-anchor="start" fill="#39d353" font-size="12" font-weight="700" font-family="monospace" opacity="0">3/7</text>
+  <text class="mono score-val sc4" x="732" y="22" text-anchor="start" fill="#39d353" font-size="12" font-weight="700" font-family="monospace" opacity="0">4/7</text>
+  <text class="mono score-val sc5" x="732" y="22" text-anchor="start" fill="#39d353" font-size="12" font-weight="700" font-family="monospace" opacity="0">5/7</text>
+  <text class="mono score-val sc6" x="732" y="22" text-anchor="start" fill="#39d353" font-size="12" font-weight="700" font-family="monospace" opacity="0">6/7</text>
+  <text class="mono score-val sc7" x="732" y="22" text-anchor="start" fill="#39d353" font-size="12" font-weight="700" font-family="monospace" opacity="0">7/7</text>
+
+  <!-- Subtle Terminal Track -->
+  <g stroke="#12161c" stroke-width="1" stroke-dasharray="3 9" fill="none">
+    <path d="M 60 64 H 730 V 104 H 120 V 144 H 730 V 184 H 60 Z" />
+  </g>
+
+  <!-- Food Words / Tokens -->
+  <text class="mono food w1" x="340" y="64" text-anchor="middle" dominant-baseline="central" fill="#ff7b72" font-size="13" font-weight="700" font-family="monospace">BUG</text>
+  <text class="mono food w2" x="620" y="64" text-anchor="middle" dominant-baseline="central" fill="#ffa657" font-size="13" font-weight="700" font-family="monospace">404</text>
+  <text class="mono food w3" x="450" y="104" text-anchor="middle" dominant-baseline="central" fill="#79c0ff" font-size="13" font-weight="700" font-family="monospace">NULL</text>
+  <text class="mono food w4" x="260" y="144" text-anchor="middle" dominant-baseline="central" fill="#d2a8ff" font-size="13" font-weight="700" font-family="monospace">TODO</text>
+  <text class="mono food w5" x="560" y="144" text-anchor="middle" dominant-baseline="central" fill="#ff7b72" font-size="13" font-weight="700" font-family="monospace">NaN</text>
+  <text class="mono food w6" x="470" y="184" text-anchor="middle" dominant-baseline="central" fill="#f2cc60" font-size="13" font-weight="700" font-family="monospace">{;}</text>
+  <text class="mono food w7" x="180" y="184" text-anchor="middle" dominant-baseline="central" fill="#79c0ff" font-size="13" font-weight="700" font-family="monospace">EOF</text>
+
+  <!-- Snake (tail first, head on top) -->
+  <g class="s6" transform="translate(60, 136)"><rect x="-5" y="-5" width="10" height="10" rx="3" fill="#0e4429" /></g>
+  <g class="s5" transform="translate(60, 124)"><rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#006d32" /></g>
+  <g class="s4" transform="translate(60, 112)"><rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#196c2e" /></g>
+  <g class="s3" transform="translate(60, 100)"><rect x="-6" y="-6" width="12" height="12" rx="3" fill="#26a641" /></g>
+  <g class="s2" transform="translate(60, 88)"><rect x="-6" y="-6" width="12" height="12" rx="3" fill="#2ea043" /></g>
+  <g class="s1" transform="translate(60, 76)"><rect x="-6" y="-6" width="12" height="12" rx="3" fill="#39d353" /></g>
+  <g class="s0" transform="translate(60, 64)">
+    <rect x="-7" y="-7" width="14" height="14" rx="4" fill="#56d364" />
+    <circle cx="-2.5" cy="-2" r="1.3" fill="#050505" />
+    <circle cx="2.5" cy="-2" r="1.3" fill="#050505" />
+  </g>
+</svg>

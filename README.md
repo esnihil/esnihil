@@ -1,16 +1,69 @@
-## Hi there 👋
+<img src="./assets/terminal-snake.svg" alt="esnihil terminal snake" width="100%" />
 
-<!--
-**esnihil/esnihil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```bash
+esnihil@qloq:~$ whoami --verbose
 
-Here are some ideas to get you started:
+  USER      esnihil
+  LOCATION  India
+  ROLE      Learner building open-source tools I actually use
+  FOCUS     Native Android (Kotlin) · AI · MCP on mobile
+  SHIPPING  Qloq v1.0.0 — minimal AMOLED-black Android AI & MCP client
+  LICENSE   AGPL-3.0 (free, BYOK, zero trackers)
+  X         https://x.com/esnihil
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**`$ open qloq`**](https://github.com/esnihil/qloq) &nbsp;·&nbsp; [**`$ download --apk`**](https://github.com/esnihil/qloq/releases) &nbsp;·&nbsp; [**`$ report-bug`**](https://github.com/esnihil/qloq/issues) &nbsp;·&nbsp; [**`$ follow @esnihil`**](https://x.com/esnihil)
+
+---
+
+### `$ ls -la ./projects`
+
+```text
+drwxr-xr-x  esnihil  qloq/    v1.0.0 — Native Android AI client with MCP support
+```
+
+<details>
+<summary><code>$ cat ./projects/qloq/summary.txt</code> <em>(click to expand)</em></summary>
+
+- **Pure AMOLED black UI** built natively for Android
+- **BYOK multi-provider** — connect directly with your own API keys, no middleman server
+- **MCP server support + local tools** — clipboard, JS execution, and inline charts inside chat
+- **100% open-source (AGPL-3.0)** — inspect the code or grab the latest APK from [Releases](https://github.com/esnihil/qloq/releases)
+
+</details>
+
+---
+
+### `$ ./ttt --multiplayer`
+
+Every visitor plays on the **same live board**. Click an open square, hit **Create** on the pre-filled issue, and your move lands right here automatically.
+
+<!-- TTT_START -->
+> `STATUS:` **Next turn: ❌ (X)** — click any open square below to play *(updates in ~10s)*
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
+|:---:|:---:|:---:|
+| [**`A1`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-0&body=Just+click+%22Create%22+below+to+place+your+move+on+A1.) | [**`A2`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-1&body=Just+click+%22Create%22+below+to+place+your+move+on+A2.) | [**`A3`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-2&body=Just+click+%22Create%22+below+to+place+your+move+on+A3.) |
+| [**`B1`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-3&body=Just+click+%22Create%22+below+to+place+your+move+on+B1.) | [**`B2`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-4&body=Just+click+%22Create%22+below+to+place+your+move+on+B2.) | [**`B3`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-5&body=Just+click+%22Create%22+below+to+place+your+move+on+B3.) |
+| [**`C1`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-6&body=Just+click+%22Create%22+below+to+place+your+move+on+C1.) | [**`C2`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-7&body=Just+click+%22Create%22+below+to+place+your+move+on+C2.) | [**`C3`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-8&body=Just+click+%22Create%22+below+to+place+your+move+on+C3.) |
+
+`SCOREBOARD` &nbsp; ❌ **X:** 0 &nbsp;·&nbsp; ⭕ **O:** 0 &nbsp;·&nbsp; 🤝 **Draws:** 0
+
+**Recent terminal log:**
+- *No moves yet — be the first to claim a square!*
+<!-- TTT_END -->
+
+---
+
+<details>
+<summary><code>$ sudo cat /root/note.txt</code></summary>
+
+```text
+[sudo] access granted.
+
+Still figuring things out one commit at a time.
+If you're trying out Qloq and something breaks, open an issue —
+bug reports teach me more than any tutorial ever could.
+```
+
+</details>
