@@ -1,0 +1,28 @@
+{
+  "board": [
+    "X",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "turn": "O",
+  "status": "playing",
+  "winner": null,
+  "lastPlayer": "esnihil",
+  "scores": {
+    "X": 0,
+    "O": 0,
+    "draws": 0
+  },
+  "recent": [
+    {
+      "player": "esnihil",
+      "text": "placed ❌ at **A1**"
+    }
+  ]
+}

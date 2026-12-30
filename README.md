@@ -39,18 +39,18 @@ drwxr-xr-x  esnihil  qloq/    v1.0.0 — Native Android AI client with MCP suppo
 Every visitor plays on the **same live board**. Click an open square, hit **Create** on the pre-filled issue, and your move lands right here automatically.
 
 <!-- TTT_START -->
-> `STATUS:` **Next turn: ❌ (X)** — click any open square below to play *(updates in ~10s)*
+> `STATUS:` **Next turn: ⭕ (O)** — click any open square below to play *(updates in ~10s)*
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |:---:|:---:|:---:|
-| [**`A1`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-0&body=Just+click+%22Create%22+below+to+place+your+move+on+A1.) | [**`A2`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-1&body=Just+click+%22Create%22+below+to+place+your+move+on+A2.) | [**`A3`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-2&body=Just+click+%22Create%22+below+to+place+your+move+on+A3.) |
+| ❌ | [**`A2`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-1&body=Just+click+%22Create%22+below+to+place+your+move+on+A2.) | [**`A3`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-2&body=Just+click+%22Create%22+below+to+place+your+move+on+A3.) |
 | [**`B1`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-3&body=Just+click+%22Create%22+below+to+place+your+move+on+B1.) | [**`B2`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-4&body=Just+click+%22Create%22+below+to+place+your+move+on+B2.) | [**`B3`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-5&body=Just+click+%22Create%22+below+to+place+your+move+on+B3.) |
 | [**`C1`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-6&body=Just+click+%22Create%22+below+to+place+your+move+on+C1.) | [**`C2`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-7&body=Just+click+%22Create%22+below+to+place+your+move+on+C2.) | [**`C3`**](https://github.com/esnihil/esnihil/issues/new?title=ttt-move-8&body=Just+click+%22Create%22+below+to+place+your+move+on+C3.) |
 
 `SCOREBOARD` &nbsp; ❌ **X:** 0 &nbsp;·&nbsp; ⭕ **O:** 0 &nbsp;·&nbsp; 🤝 **Draws:** 0
 
 **Recent terminal log:**
-- *No moves yet — be the first to claim a square!*
+- `@esnihil` placed ❌ at **A1**
 <!-- TTT_END -->
 
 ---
