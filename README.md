@@ -20,7 +20,7 @@ esnihil@qloq:~$ whoami --verbose
 ### `$ ls -la ./projects`
 
 ```text
-drwxr-xr-x  esnihil  qloq/    v1.0.0 — Native Android AI client with MCP support
+drwxr-xr-x  esnihil  qloq/    v1.1.0 — Native Android AI client with MCP support
 ```
 
 <details>
